@@ -1,0 +1,90 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+.container {
+  min-height: 100vh;
+  padding: 40px;
+  text-align: center;
+}
+
+.score {
+  font-size: 3rem;
+  margin-bottom: 30px;
+}
+
+.heading {
+  margin-bottom: 20px;
+}
+
+.number-container {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  margin-bottom: 25px;
+}
+
+.number-btn {
+  width: 55px;
+  height: 55px;
+  border: 2px solid black;
+  border-radius: 10px;
+  background: white;
+  font-size: 18px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: all 0.25s ease;
+}
+
+.number-btn:hover {
+  transform: scale(1.1);
+}
+
+.active {
+  background: black;
+  color: white;
+}
+
+.selected {
+  margin-bottom: 25px;
+}
+
+.dice {
+  font-size: 5rem;
+  margin-bottom: 25px;
+}
+
+.btn-group {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+}
+
+.btn-group button {
+  padding: 12px 20px;
+  border: none;
+  border-radius: 8px;
+  background: black;
+  color: white;
+  cursor: pointer;
+  transition: all 0.25s ease;
+}
+
+.btn-group button:hover {
+  transform: scale(1.05);
+}
+
+.rules {
+  width: 500px;
+  margin: 30px auto;
+  padding: 20px;
+  border-radius: 10px;
+  background: #f2f2f2;
+  text-align: left;
+}
+
+.error {
+  color: red;
+  margin-bottom: 15px;
+}
